@@ -1,0 +1,366 @@
+@font-face{
+    font-family: roboto;
+    src: url(../assets/fonts/Roboto-src.ttf)
+}
+
+body{
+    background-color: #3d5375;
+    font-family: roboto;
+}
+
+#Header{
+    display: flex;
+    flex-direction: row;
+    background: #7ba9e0;
+    height: 200px;
+}
+
+#loginBtn{
+    text-decoration: none;
+    font-family: roboto;
+    background: #dee1ea;
+    width: 100px;
+    height: 20px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+    color: #3d5375;
+    margin: 10px;
+    justify-self: center;
+    align-self: center;
+}
+
+#Logo{
+    width: 10%;
+    height: 100%;
+}
+
+#navbar ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #6b7daf;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#navbar ul li a{
+    display: block;
+    color: #FFF5F9;
+    padding: 15px;
+    text-decoration: none;
+    width: 100px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+#navbar ul li a:hover{
+    background-color: #556285;
+}
+
+#infoAgencia{
+    justify-self: center;
+    align-self: center;
+    display: flex;
+    width: 60%;
+    background-color: #919cb9;
+    margin: 15px;
+    border: 3px solid;
+    border-color: #3d5375;
+    border-radius: 10px;
+}
+
+#infoText{
+    color: #0B1F3B;
+    margin: 5px;
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+    font-size: 30px;
+}
+
+#infoLogo{
+    width: 40%;
+    height: 60%;
+    justify-self: center;
+    align-self: center;
+}
+#FeaturedTravelsGrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+#FeaturedTravelsGrid a{
+    text-decoration: none;
+}
+.FeaturedTravel{
+    color: whitesmoke;
+    border: 3px solid;
+    border-color: #a2b5eb;
+    border-radius: 10px;
+    width: 90%;
+    height: 550px;
+    margin: 5px;
+    background: #6376ac;
+    object-fit: cover;
+    justify-items: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+
+
+}
+
+.FeaturedTravel:hover{
+    padding-left: 5px;
+    padding-right: 5px;
+}
+#FeaturedTravelTitle{
+    background-color: #afb3c0;
+    padding: 5px;
+    border-radius: 10px;
+}
+.featuredTravelImg{
+    border-radius: 20px;
+    width: 90%;
+    height: 65%;
+}
+
+footer{
+    background: #7ba9e0;
+    height: 200px;
+    border-top: 3px solid;
+    border-color: #cccccc;
+}
+
+#politicas{
+    justify-self: center;
+    align-self: center;
+    margin-top: 20px;
+}
+
+#AllTravelsGrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.travelAdmin{
+    border: 3px solid;
+    border-color: #a2b5eb;
+    border-radius: 10px;
+    background: #6376ac;
+    text-align: center;
+    color: whitesmoke;
+    margin: 5px;
+    overflow: hidden;
+    width: 90%;
+    height: 550px;
+}
+.travelAdmin h2{
+    background-color: #afb3c0;
+    margin: 25px;
+    border-radius: 20px;
+}
+
+.travel{
+    border: 3px solid;
+    border-color: #a2b5eb;
+    border-radius: 10px;
+    background: #6376ac;
+    text-align: center;
+    color: whitesmoke;
+    margin: 5px;
+    overflow: hidden;
+    width: 90%;
+    height: 450px;
+}
+
+.travel:hover{
+    padding-left: 5px;
+}
+.travel h2{
+    background-color: #afb3c0;
+    margin: 25px;
+    border-radius: 20px;
+}
+
+.travelImg{
+    border-radius: 20px;
+    width: 90%;
+    height: 50%;
+}
+
+.buttonBox{
+    height: 20%;
+    align-content: center;
+}
+
+.modifyBtn{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    align-content: center;
+    background: #3d5375;
+    margin: 15px;
+}
+
+.modifyBtn:hover{
+    background: #4c64c9;
+}
+.deleteBtn{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    align-content: center;
+    background: #ef9aa5;
+    margin: 15px;
+}
+
+.deleteBtn:hover{
+    background: #c86b7b;
+}
+
+form{
+    background: #ccd3d6;
+    padding: 20px;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+form input {
+    border-radius: 5px;
+    padding: 10px;
+    border: none;
+    margin-left: 10px;
+}
+
+.campoModificar{
+    padding: 15px;
+    margin: 10px;
+    background: #51b6e1;
+    border-radius: 10px;
+}
+
+.campoModificar label{
+    font-weight: 600;
+}
+
+#guardarMod{
+    background: #9def9a;
+    padding: 5px;
+    margin: 10px;
+    font-size: 20;
+    border: 2px solid;
+    border-radius: 10px;
+    border-color: #7ba9e0;
+}
+
+.goBack{
+    text-decoration: none;
+    color: black;
+    background: #da6883;
+    padding: 5px;
+    margin: 10px;
+    font-size: 20;
+    border: 2px solid;
+    border-radius: 10px;
+    border-color: #7ba9e0;
+}
+
+.modBox{
+    background: #ccd3d6;
+    padding: 20px;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+#travelExtendedInfo{
+    display: grid;
+    grid-template-areas:
+        'img info'
+        'img info'
+        'dsc dsc';
+}
+
+#imgDiv{
+    margin: 10px;
+    border-radius: 70px;
+    grid-area: img;
+    overflow: hidden;
+}
+
+#imgDiv img{
+    width: 100%;
+    height: 100%;
+}
+
+#basicInfo{
+    margin: 10px;
+    text-align: center;
+    font-size: 35;
+    justify-items: center;
+    grid-area: info;
+    width: 100%;
+    height: 100%;
+    color: whitesmoke;
+}
+#basicInfo h1{
+    background: #afb3c0;
+    padding: 20px;
+    border-radius: 20px;
+}
+#descriptionDiv{
+    margin: 10px;
+    background: #919cb9;
+    border-radius: 20px;
+    font-size: 30;
+    grid-area: dsc;
+    text-align: center;
+    color: #0B1F3B;
+}
+
+#AllTravelsGrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+#AllTravelsGrid a{
+    text-decoration: none;
+    color: white;
+}
+
+#buscador{
+    margin: 15px;
+    justify-items: center;
+}
+
+#buscador form{
+    padding: 5px;
+    width: 50%;
+    height: 50px;
+    align-content: center;
+}
+#inputBuscador {
+    width: 85%;
+    height: 50%;
+}
+
+#inputBuscar{
+    background: #8089bc;
+    width: 10%;
+    height: 90%;
+    text-align: center;
+    font-size: 17px;
+}
+
+#inputBuscar:hover{
+    background: #495071;
+    color: whitesmoke;
+}
+
+
